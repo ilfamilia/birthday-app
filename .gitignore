@@ -1,0 +1,49 @@
+# Java compilation
+*.class
+*.log
+
+# Packaged files
+*.jar
+*.war
+*.ear
+
+# Build directories
+/target/
+/build/
+/out/
+/bin/
+/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/dist/
+/.nb-gradle/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local environment files
+.env
+.env.*
+
+# Databases (if local/dev)
+*.db
+*.sqlite
+
+# Test / coverage
+/coverage/
+/reports/
